@@ -4,8 +4,8 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-21T07:29:45Z",
-  "modifiedBy" : "LEI的Mac Studio",
+  "modifiedAt" : "2026-12-21T12:19:00Z",
+  "modifiedBy" : "LEI’s MacBook Pro",
   "segments" : [
     {
       "act" : {
@@ -13,11 +13,18 @@
       },
       "head" : true,
       "id" : "63C54D86-0FC2-4360-8E5D-5EE660DAB52C",
-      "kind" : "uncut",
+      "kind" : "shot",
       "scene" : {
         "real" : false
       },
-      "t" : 0
+      "t" : 0,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "48B8F90F-CE20-4B3F-B0D8-2EB818773CA3",
+      "kind" : "uncut",
+      "t" : 204.62131250000002
     },
     {
       "desc" : "测试",
