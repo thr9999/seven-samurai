@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-21T12:27:23Z",
+  "modifiedAt" : "2026-12-21T12:30:30Z",
   "modifiedBy" : "LEI’s MacBook Pro",
   "segments" : [
     {
@@ -114,8 +114,50 @@
     {
       "head" : true,
       "id" : "2DE6E8C0-1DB8-4033-8A4B-9D0D79F07FC5",
+      "kind" : "shot",
+      "t" : 295.962625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "34D78D7B-0598-4168-BF41-5909330CCF5C",
+      "kind" : "shot",
+      "t" : 297.714375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "E5100E51-5E18-44E7-8AB9-2037CE331112",
+      "kind" : "shot",
+      "t" : 299.46612500000003,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "05E936FE-4B58-4C7D-8895-247FA092A314",
+      "kind" : "shot",
+      "t" : 300.6339375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "39851201-31CD-4096-888F-B5217B075638",
+      "kind" : "shot",
+      "t" : 302.344,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "7711280D-107D-429D-85A8-F8F5F68AD0D5",
+      "kind" : "shot",
+      "t" : 303.5535625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "8D5D15E5-DF6C-4249-A70A-4050BA05C16E",
       "kind" : "uncut",
-      "t" : 295.962625
+      "t" : 304.55456250000003
     },
     {
       "desc" : "测试",
