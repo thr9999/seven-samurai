@@ -1,0 +1,77 @@
+{
+  "format" : 4,
+  "id" : "legacy-63C54D86-0FC2-4360-8E5D-5EE660DAB52C",
+  "marks" : [
+
+  ],
+  "modifiedAt" : "2026-12-21T07:29:45Z",
+  "modifiedBy" : "LEI的Mac Studio",
+  "segments" : [
+    {
+      "act" : {
+        "real" : false
+      },
+      "head" : true,
+      "id" : "63C54D86-0FC2-4360-8E5D-5EE660DAB52C",
+      "kind" : "uncut",
+      "scene" : {
+        "real" : false
+      },
+      "t" : 0
+    },
+    {
+      "desc" : "测试",
+      "head" : true,
+      "id" : "A8A86B72-223E-4A81-8506-7167401F2DE2",
+      "kind" : "shot",
+      "t" : 2830.161,
+      "tail" : true
+    },
+    {
+      "id" : "DD052F64-2A34-4F25-81E0-89087AAD6DEF",
+      "kind" : "gap",
+      "move" : "固定",
+      "t" : 2837.1263125
+    },
+    {
+      "angle" : "平视",
+      "desc" : "范德萨范德萨",
+      "entry" : "叠化",
+      "head" : true,
+      "id" : "B903BEC2-9117-4ACD-A880-5AAAB553FFB6",
+      "kind" : "shot",
+      "move" : "升降",
+      "size" : "大远景",
+      "t" : 2849.5136875,
+      "tail" : true
+    },
+    {
+      "id" : "8328B3CD-5B51-4D4A-968D-DCFEDB98239B",
+      "kind" : "uncut",
+      "t" : 2853.5176874999997,
+      "tail" : true
+    },
+    {
+      "id" : "B9D80047-9B93-468E-B242-5E993782D123",
+      "kind" : "gap",
+      "t" : 2859.0231875
+    },
+    {
+      "desc" : "这是一个XX镜头",
+      "head" : true,
+      "id" : "E6AD2999-8CD4-4EB9-97CC-43AA5599D635",
+      "kind" : "shot",
+      "t" : 3597.9082333333336,
+      "tail" : true
+    }
+  ],
+  "title" : "七武士",
+  "video" : {
+    "duration" : 12424.49,
+    "fingerprint" : "s1:d60ecbe415e655ec629b251434d23e9fa90f2e43422d796a8fdbae73382aa51a",
+    "frame" : 0.04171309406617457,
+    "fullHash" : "sha256:bc8309468ab9ef93f39ddf826c28e4a9429cb5975349058d1825448fa9b39b65",
+    "name" : "七武士.mp4",
+    "size" : 1309899266
+  }
+}
