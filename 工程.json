@@ -4,8 +4,8 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-21T12:34:35Z",
-  "modifiedBy" : "LEI’s MacBook Pro",
+  "modifiedAt" : "2026-12-22T01:54:20Z",
+  "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
       "act" : {
@@ -180,8 +180,64 @@
     {
       "head" : true,
       "id" : "34EAB93E-3BA6-4BC9-8C71-D34B79EF2B01",
+      "kind" : "shot",
+      "t" : 331.24793750000003,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "B7C31B3F-CC74-4548-AD38-45D3A33E6D22",
+      "kind" : "shot",
+      "t" : 366.783125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "9022E8A8-FDA1-4879-B38A-8EBEC455F8BA",
+      "kind" : "shot",
+      "t" : 374.8745625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "B9264954-C83B-4B85-9A5C-C4ADC444A4A0",
+      "kind" : "shot",
+      "t" : 377.1268125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "F10DCD03-1A49-4657-B143-4B90423249CB",
+      "kind" : "shot",
+      "t" : 378.4614375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "44185CF3-1011-4E30-9DEB-F326A3AC16DA",
+      "kind" : "shot",
+      "t" : 381.9649375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "D4B351A0-D47D-40D0-8575-EF393A3294E1",
+      "kind" : "shot",
+      "t" : 385.051375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "C865BCD6-98F5-4182-A431-A8474FB630B4",
+      "kind" : "shot",
+      "t" : 386.1775,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "F25AFC9A-59E2-463F-9881-A9B08E4747EB",
       "kind" : "uncut",
-      "t" : 331.24793750000003
+      "t" : 395.812125
     },
     {
       "desc" : "测试",
