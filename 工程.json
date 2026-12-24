@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-24T05:02:03Z",
+  "modifiedAt" : "2026-12-24T05:04:41Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -705,8 +705,64 @@
     {
       "head" : true,
       "id" : "70AA386D-D8CB-4EDD-B18F-A62D32A244C7",
+      "kind" : "shot",
+      "t" : 1038.8297499999999,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "5D4C9F67-ACB5-47E0-BF39-06F432DFAADD",
+      "kind" : "shot",
+      "t" : 1042.2915624999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "8078CC06-08EB-4305-9AE5-1A37D1D8FBD3",
+      "kind" : "shot",
+      "t" : 1046.2121249999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "441BD83A-553E-499D-A060-C0FBCF2F9E1F",
+      "kind" : "shot",
+      "t" : 1052.3849375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "512E528B-606F-48FC-9A19-0B7AB7F865E6",
+      "kind" : "shot",
+      "t" : 1059.5171249999999,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "FF574C32-0D14-4914-84BD-5CD0F8573AE0",
+      "kind" : "shot",
+      "t" : 1078.7446874999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "AC91E7E0-05E8-44F5-B7EF-DD40A3A9BF42",
+      "kind" : "shot",
+      "t" : 1081.205125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "8C442904-0AB8-47AB-8236-687B47B07E27",
+      "kind" : "shot",
+      "t" : 1087.6699374999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "4318BD83-93BF-4D2E-9DA4-841C3214BB7B",
       "kind" : "uncut",
-      "t" : 1038.8297499999999
+      "t" : 1098.84775
     },
     {
       "desc" : "测试",
