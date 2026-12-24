@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-24T05:56:36Z",
+  "modifiedAt" : "2026-12-24T05:59:58Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -1132,8 +1132,85 @@
     {
       "head" : true,
       "id" : "602567D5-6E97-4D51-991B-0BD357C760F9",
+      "kind" : "shot",
+      "t" : 1453.0766875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "D4E1E7C9-A5BD-4E40-92AB-E62FAA8031F8",
+      "kind" : "shot",
+      "t" : 1480.7293124999999,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "583AC93B-C49F-4044-8029-085239DE92D2",
+      "kind" : "shot",
+      "t" : 1490.53075,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "6D0D05FE-5358-4051-8327-919573F01C38",
+      "kind" : "shot",
+      "t" : 1494.9935624999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "9EFAE573-D997-48DF-ACA9-9DD19E1DCA9C",
+      "kind" : "shot",
+      "t" : 1501.1664374999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "EE8C22DB-0399-4173-A3F7-1C8853C15EFD",
+      "kind" : "shot",
+      "t" : 1506.0463124999999,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "5030243C-D53D-49DA-AE5C-AAF4CDA11DCD",
+      "kind" : "shot",
+      "t" : 1516.7236249999999,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "B9B693E9-0001-4E21-982F-8F9880A751A7",
+      "kind" : "shot",
+      "t" : 1520.8944999999999,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "3B4D3204-8643-46AB-8DE4-B4C43E0267CC",
+      "kind" : "shot",
+      "t" : 1539.2461875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "CE714CD9-DF72-410F-845A-27832128157F",
+      "kind" : "shot",
+      "t" : 1544.418,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "8E3E7E6C-2DAE-4D98-82DB-56CE7957B2A6",
+      "kind" : "shot",
+      "t" : 1558.2234999999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "FFC604E8-DAB9-49B4-A1D5-28D090645365",
       "kind" : "uncut",
-      "t" : 1453.0766875
+      "t" : 1561.68525
     },
     {
       "desc" : "测试",
