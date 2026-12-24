@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-24T05:43:32Z",
+  "modifiedAt" : "2026-12-24T05:46:33Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -880,8 +880,78 @@
     {
       "head" : true,
       "id" : "19AD7768-467B-499C-8DB6-1365C2ABFF37",
+      "kind" : "shot",
+      "t" : 1238.86275,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "0ED93AE0-2DD6-49E9-9A1A-2DFD635F91A6",
+      "kind" : "shot",
+      "t" : 1279.319875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "73DE59A1-02BF-432F-B9A4-31A296BFB194",
+      "kind" : "shot",
+      "t" : 1291.8324375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "B4F82A9B-E452-47DE-813E-D1323C5114FB",
+      "kind" : "shot",
+      "t" : 1305.8047499999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "913B70D0-C6EC-4446-8ADB-85160AA7B078",
+      "kind" : "shot",
+      "t" : 1308.3072499999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "C9AADC43-D27E-48EF-9248-3CD43B7C0A36",
+      "kind" : "shot",
+      "t" : 1312.3529374999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "8499FB7A-12C0-45F9-85BD-F9141CF34990",
+      "kind" : "shot",
+      "t" : 1316.8574374999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "F3D2E11F-2E87-4DCD-A350-AE9F0548B04B",
+      "kind" : "shot",
+      "t" : 1319.401625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "80ED3E07-E483-4DAD-B8C5-756F41FE8124",
+      "kind" : "shot",
+      "t" : 1326.2835624999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "68C924C5-4936-4FBD-964C-D05218CD65FD",
+      "kind" : "shot",
+      "t" : 1329.4533749999998,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "E51BDBF8-1EB3-4060-AD18-64EF6C32F904",
       "kind" : "uncut",
-      "t" : 1238.86275
+      "t" : 1336.5020625
     },
     {
       "desc" : "测试",
