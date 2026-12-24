@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-22T01:59:50Z",
+  "modifiedAt" : "2026-12-24T00:38:44Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -243,8 +243,22 @@
     {
       "head" : true,
       "id" : "55285E4B-309E-4887-9D79-BE1691A91C37",
+      "kind" : "shot",
+      "t" : 418.626625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "0B74EADA-6611-4375-B468-036EBA984E1A",
+      "kind" : "shot",
+      "t" : 438.2295625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "EB2838C8-AA3A-4594-B0A9-C8B397E0532A",
       "kind" : "uncut",
-      "t" : 418.626625
+      "t" : 456.4144375
     },
     {
       "desc" : "测试",
