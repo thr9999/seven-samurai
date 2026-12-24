@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-24T04:46:53Z",
+  "modifiedAt" : "2026-12-24T04:52:36Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -488,8 +488,92 @@
     {
       "head" : true,
       "id" : "F14BC4D0-F1F9-4962-B378-BB83D2B9080B",
+      "kind" : "shot",
+      "t" : 694.7360625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "784017FD-D270-4CD2-B2A2-C138161F33BA",
+      "kind" : "shot",
+      "t" : 696.9883125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "57875C7A-E977-421D-8C64-A998F971EB4A",
+      "kind" : "shot",
+      "t" : 708.333,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "8EC2DABA-DF15-468A-A56A-BF53A9A3FB93",
+      "kind" : "shot",
+      "t" : 713.7550625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "E06930C0-BDF4-48F5-B366-CB162ED87728",
+      "kind" : "shot",
+      "t" : 734.4003125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "BDE24BF2-DC2D-420A-8EB8-AB623CADDABB",
+      "kind" : "shot",
+      "t" : 742.99225,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "138F4246-AF1C-4828-9D67-2878EFE61F4E",
+      "kind" : "shot",
+      "t" : 758.7996875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "C8CD4F6D-F610-4A28-A11E-A581D155FC09",
+      "kind" : "shot",
+      "t" : 773.5645,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "8F07555D-7708-437A-B9D0-F55B39F55878",
+      "kind" : "shot",
+      "t" : 777.2348125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "A8A1761B-BDC4-4AD9-B385-0FBD30979069",
+      "kind" : "shot",
+      "t" : 779.5287500000001,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "C44E678E-9958-4840-AE2D-B7E61CF6D09C",
+      "kind" : "shot",
+      "t" : 782.5318125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "BC1B8754-B127-4564-A8EC-DE18D958244A",
+      "kind" : "shot",
+      "t" : 785.0343125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "BA4B633C-18BC-4EAC-805A-8A84C4808669",
       "kind" : "uncut",
-      "t" : 694.7360625
+      "t" : 795.4196875
     },
     {
       "desc" : "测试",
