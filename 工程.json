@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-24T04:42:53Z",
+  "modifiedAt" : "2026-12-24T04:46:53Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -369,8 +369,127 @@
     {
       "head" : true,
       "id" : "04E0A530-09C3-4CD4-ADD7-53FC5958605E",
+      "kind" : "shot",
+      "t" : 627.8775625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "FC49521C-3B40-44EF-9FD6-E74420A6F607",
+      "kind" : "shot",
+      "t" : 633.8418125000001,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "4DC267A0-62D3-4246-81E4-82474F82E499",
+      "kind" : "shot",
+      "t" : 637.095125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "0715CEE8-CB3E-4488-9728-C9EA3A5A6673",
+      "kind" : "shot",
+      "t" : 640.5151875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "0B2ED33E-860B-44B7-B157-437E2E6306E8",
+      "kind" : "shot",
+      "t" : 646.8965625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "34B46487-A9C7-43E5-B993-8F6DE7439DC3",
+      "kind" : "shot",
+      "t" : 650.858875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "0D866470-F13D-488A-8BB5-321E542FD594",
+      "kind" : "shot",
+      "t" : 652.986,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "1C726F5C-F155-49E2-A69D-F043C544F45B",
+      "kind" : "shot",
+      "t" : 656.572875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "B2E706CD-9435-4750-91B2-3FD5BBBED63E",
+      "kind" : "shot",
+      "t" : 657.7824375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "CDD08BDB-2A46-4C3E-A679-FE568126512A",
+      "kind" : "shot",
+      "t" : 658.9503125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "92EDA339-CAEF-416A-8A33-8840947A2BAE",
+      "kind" : "shot",
+      "t" : 661.24425,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "850F659D-A3E7-4DA5-B9B4-83F3B7ECF01A",
+      "kind" : "shot",
+      "t" : 664.6643125,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "09448370-45D7-45C7-AD52-CEE18326C4B9",
+      "kind" : "shot",
+      "t" : 671.0874375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "3F39CEE9-AACD-4E5F-A0D6-A227449C1C6D",
+      "kind" : "shot",
+      "t" : 673.2979375,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "EBCD927E-3D8F-41E8-BAF9-CC53080B0A55",
+      "kind" : "shot",
+      "t" : 675.5501875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "F1F2AAA2-E6FD-400A-BB30-6FBA2BBB65CC",
+      "kind" : "shot",
+      "t" : 688.3546875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "AA56596D-42C2-4B27-8668-9B647BE39899",
+      "kind" : "shot",
+      "t" : 692.3586875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "F14BC4D0-F1F9-4962-B378-BB83D2B9080B",
       "kind" : "uncut",
-      "t" : 627.8775625
+      "t" : 694.7360625
     },
     {
       "desc" : "测试",
