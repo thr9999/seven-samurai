@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-24T00:44:06Z",
+  "modifiedAt" : "2026-12-24T01:21:24Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -299,8 +299,15 @@
     {
       "head" : true,
       "id" : "15723794-E6BA-40E6-A7F8-F5C40C3E8AA0",
+      "kind" : "shot",
+      "t" : 535.8271875,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "2E9821D8-7428-4BAB-A690-CA94DA99923F",
       "kind" : "uncut",
-      "t" : 535.8271875
+      "t" : 537.8291875
     },
     {
       "desc" : "测试",
