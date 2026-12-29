@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-29T04:35:30Z",
+  "modifiedAt" : "2026-12-29T04:37:36Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -34,10 +34,28 @@
       "tail" : true
     },
     {
+      "angle" : "俯视",
+      "entry" : "切",
       "head" : true,
       "id" : "C7892E23-455C-4943-9B39-129BAB1B09DC",
       "kind" : "shot",
+      "move" : "摇",
+      "size" : "远景",
       "t" : 219.01068750000002,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "805A3C07-0B8B-4552-91E4-D5C56A8E08B5",
+      "kind" : "shot",
+      "t" : 224.307625,
+      "tail" : true
+    },
+    {
+      "head" : true,
+      "id" : "469F830A-5163-4108-8978-09D4761DFD03",
+      "kind" : "shot",
+      "t" : 227.18550000000002,
       "tail" : true
     },
     {
