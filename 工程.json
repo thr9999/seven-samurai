@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-24T06:01:20Z",
+  "modifiedAt" : "2026-12-29T04:30:30Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -27,6 +27,7 @@
       "head" : true,
       "id" : "48B8F90F-CE20-4B3F-B0D8-2EB818773CA3",
       "kind" : "shot",
+      "size" : "大远景",
       "t" : 204.62131250000002,
       "tail" : true
     },
