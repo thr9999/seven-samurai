@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-29T04:37:36Z",
+  "modifiedAt" : "2026-12-29T04:41:15Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -35,6 +35,7 @@
     },
     {
       "angle" : "俯视",
+      "desc" : "镜头更近，镜头被灌木，环境包围，依然都是逆光剪影。快摇镜头跟随，体现山贼马队的速度。",
       "entry" : "切",
       "head" : true,
       "id" : "C7892E23-455C-4943-9B39-129BAB1B09DC",
@@ -45,16 +46,26 @@
       "tail" : true
     },
     {
+      "angle" : "仰视",
+      "desc" : "比之前镜头远一点",
+      "entry" : "切",
       "head" : true,
       "id" : "805A3C07-0B8B-4552-91E4-D5C56A8E08B5",
       "kind" : "shot",
+      "move" : "摇",
+      "size" : "远景",
       "t" : 224.307625,
       "tail" : true
     },
     {
+      "angle" : "俯视",
+      "desc" : "从大远景到远景较近处，再到较远处，再到大远景，最后镜头暗下去，交代山贼来了。",
+      "entry" : "切",
       "head" : true,
       "id" : "469F830A-5163-4108-8978-09D4761DFD03",
       "kind" : "shot",
+      "move" : "固定",
+      "size" : "大远景",
       "t" : 227.18550000000002,
       "tail" : true
     },
