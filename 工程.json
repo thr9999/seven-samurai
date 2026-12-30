@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-30T05:09:37Z",
+  "modifiedAt" : "2026-12-30T05:13:53Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -82,16 +82,25 @@
       "tail" : true
     },
     {
+      "angle" : "平视",
+      "desc" : "镜头先是空镜，再有人进来，代表“意外”，如果细说可以是从村民的视角上来说，“来人了”。虽然镜头“甩”的很快，但是还能跟主人，所以还是定义成摇。",
+      "entry" : "切",
       "head" : true,
       "id" : "2D360D27-450A-462E-A553-59A4AC6F2C02",
       "kind" : "shot",
+      "move" : "摇",
+      "size" : "全景",
       "t" : 237.5291875,
       "tail" : true
     },
     {
+      "angle" : "俯视",
+      "entry" : "叠化",
       "head" : true,
       "id" : "27743C91-8CFB-438F-AFA1-F820B254476F",
       "kind" : "shot",
+      "move" : "固定",
+      "size" : "全景",
       "t" : 242.867875,
       "tail" : true
     },
