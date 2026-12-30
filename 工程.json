@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-29T04:41:15Z",
+  "modifiedAt" : "2026-12-30T05:03:32Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -70,9 +70,11 @@
       "tail" : true
     },
     {
+      "angle" : "平视",
       "head" : true,
       "id" : "A5FA67D5-3714-49DE-954C-B11F3057A079",
       "kind" : "shot",
+      "size" : "全景",
       "t" : 233.73375000000001,
       "tail" : true
     },
