@@ -4,7 +4,7 @@
   "marks" : [
 
   ],
-  "modifiedAt" : "2026-12-30T05:03:32Z",
+  "modifiedAt" : "2026-12-30T05:05:55Z",
   "modifiedBy" : "LEI的Mac Studio",
   "segments" : [
     {
@@ -71,9 +71,12 @@
     },
     {
       "angle" : "平视",
+      "desc" : "和前面5个运动镜头做对比，有“快到地方了”的感觉",
+      "entry" : "叠化",
       "head" : true,
       "id" : "A5FA67D5-3714-49DE-954C-B11F3057A079",
       "kind" : "shot",
+      "move" : "固定",
       "size" : "全景",
       "t" : 233.73375000000001,
       "tail" : true
